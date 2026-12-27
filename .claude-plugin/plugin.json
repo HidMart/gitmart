@@ -1,7 +1,7 @@
 {
   "name": "gitmart",
-  "version": "1.0.0",
-  "description": "Create GitHub projects, write code, commit, publish and return links. Persian friendly.",
+  "version": "1.1.0",
+  "description": "Create, manage and delete GitHub projects from chat. Persian friendly.",
   "author": {
     "name": "MARTO"
   }

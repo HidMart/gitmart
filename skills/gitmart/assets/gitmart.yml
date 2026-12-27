@@ -1,0 +1,26 @@
+name: gitmart
+run-name: delete ${{ inputs.repo }}
+on:
+  workflow_dispatch:
+    inputs:
+      repo:
+        required: true
+        type: string
+      confirm:
+        required: true
+        type: string
+permissions: {}
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ secrets.GITMART_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+          REPO: ${{ inputs.repo }}
+          CONFIRM: ${{ inputs.confirm }}
+        run: |
+          [[ "$REPO" =~ ^[A-Za-z0-9._-]+$ ]]
+          [ "$REPO" = "$CONFIRM" ]
+          case "${REPO,,}" in gitmart|gitmart-tools) exit 1 ;; esac
+          gh api -X DELETE "repos/$OWNER/$REPO"

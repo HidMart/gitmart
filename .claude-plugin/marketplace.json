@@ -7,7 +7,7 @@
     {
       "name": "gitmart",
       "source": "./",
-      "description": "Create and manage GitHub projects from chat"
+      "description": "Create, manage and delete GitHub projects from chat"
     }
   ]
 }
