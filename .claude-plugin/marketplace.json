@@ -1,0 +1,13 @@
+{
+  "name": "gitmart",
+  "owner": {
+    "name": "MARTO"
+  },
+  "plugins": [
+    {
+      "name": "gitmart",
+      "source": "./",
+      "description": "Create and manage GitHub projects from chat"
+    }
+  ]
+}
